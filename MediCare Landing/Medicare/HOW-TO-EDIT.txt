@@ -1,0 +1,42 @@
+MEADOWCREST MEDICARE LANDING PAGES - HOW TO EDIT
+================================================
+
+PAGES (each one stands alone)
+  index.html          Medicare Advantage Open Enrollment page (with countdown + video)
+  landing v2.html     Special Needs Plan page
+  landing v3.html     "Switch to Meadowcrest" page -> its form opens thank-you-v3.html
+  thank-you-v3.html   Thank-you page for v3
+  v3-test .html       an older test copy of v3 - left untouched, not needed
+
+SHARED FILES
+  css/layout.css   original colors, fonts, buttons and card shapes
+  css/site.css     phone menu, phone/tablet layouts, forms, footer (desktop look unchanged)
+  js/site.js       countdown, phone menu, form checks, footer year
+  images/web/      light .webp copies of the big photos the pages now use
+  After editing css/js, bump the "?v=1" where they are linked at the top of each page.
+
+MENU
+  Each page has the desktop menu (<nav class="header-nav">) and the phone menu
+  (#mobile-menu) right below it. Links jump to #benefits #process #contact #appointment.
+
+COUNTDOWN (index.html)
+  Works out the days automatically: Oct 15 - Dec 7 it counts down to Dec 7, the rest of
+  the year it shows days until enrollment opens. Dates are OPEN / CLOSE in js/site.js.
+
+FORMS
+  A plain HTML page cannot send email. Each form has action="#" and data-demo:
+  set action="" to your form service (Formspree, Netlify Forms, a mailer...) and remove
+  data-demo. Until then the forms check the fields and show a thank-you note
+  (v3 goes to thank-you-v3.html). landing v3 used to hold the WordPress shortcode
+  [contact-form-7 id="1236" title="Substandard Primary Care"] - noted in a comment.
+
+PLACEHOLDERS - search for "Lorem ipsum"
+  - index: hearing aid amount "[$XXX]"; check Alisha's photo (photo2 shows a man)
+  - index: comparison guide form (needs your email list)
+
+VIDEO
+  index.html plays https://www.meadowcrestfp.com/wp-content/uploads/2022/10/Dr.-Alex.mp4
+  (the original pointed to a missing "movie.mp4").
+
+BACKUP
+  The pages as they were before this cleanup: _backup_before_cleanup/

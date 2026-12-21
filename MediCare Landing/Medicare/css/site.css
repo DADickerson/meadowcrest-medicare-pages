@@ -1,0 +1,217 @@
+/* ==========================================================================
+   Meadowcrest Medicare landing pages - site.css
+   Loaded after layout.css. Desktop keeps the original design; this file adds
+   the phone menu, fixes layouts that broke on tablets/phones, and styles the
+   new working pieces (countdown, forms, video, footer).
+   Colors: blue #35BAF2 / #2895CC, navy text #455d90, gold #D5B680, grey #515B69
+   ========================================================================== */
+
+body { overflow-x: hidden; }
+img { max-width: 100%; height: auto; }
+[id] { scroll-margin-top: 90px; }
+em { color: inherit; }
+
+/* --------------------------------------------------------------------------
+   Header + phone menu
+   -------------------------------------------------------------------------- */
+.header { z-index: 980; box-shadow: 0 2px 14px rgba(40,149,204,.08); }
+.header-bar { display: flex; align-items: center; gap: 20px; min-height: 84px; }
+.header-logo { flex: none; line-height: 0; }
+.header .logo { max-width: 230px; margin: 0; }
+.header-nav { margin-left: auto; align-self: stretch; }
+.header .nav { display: flex; height: 100%; margin: 0; padding: 0; list-style: none; }
+.header .nav li { display: flex; }
+.header .nav a { display: flex; align-items: center; padding: 0 26px; border-top: 8px solid transparent; font-weight: 600; }
+.header .nav a:hover, .header .nav li.uk-active a { border-top-color: var(--blue2); }
+@media (max-width: 1399px) { .header .nav a { padding: 0 18px; font-size: .9rem; } }
+@media (max-width: 1199px) { .header .nav a { padding: 0 12px; font-size: .85rem; } .header .logo { max-width: 190px; } }
+.menu-toggle { margin-left: auto; background: none; border: 2px solid var(--blue); color: var(--blue); border-radius: 12px; width: 46px; height: 46px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: background-color .2s, color .2s; }
+.menu-toggle:hover { background: var(--blue); color: #fff; }
+@media (max-width: 639px) { .header-bar { min-height: 70px; } .header .logo { max-width: 160px; } }
+
+.mobile-menu .uk-offcanvas-bar { background: #2895CC; padding: 30px 28px; }
+.mobile-menu .mm-logo { margin: 6px 0 26px; }
+.mobile-menu .uk-nav-default > li > a { color: #fff; font-size: 1.15rem; font-weight: 600; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
+.mobile-menu .uk-nav-default > li > a:hover { color: #fff; opacity: .8; }
+
+/* --------------------------------------------------------------------------
+   Buttons: hover states + long labels wrap neatly
+   -------------------------------------------------------------------------- */
+.btn.uk-button, .btn-v3.uk-button { line-height: 1.3; padding: 10px 28px; min-height: 44px; white-space: normal; max-width: 100%; transition: background-color .2s, color .2s, border-color .2s; }
+.btn.uk-button:hover { background: #35BAF2; color: #fff; border-color: #35BAF2; }
+.btn-v3.uk-button { padding: 10px 28px !important; }
+.btn-v3.uk-button:hover { background: #455d90 !important; color: #fff !important; border-color: #455d90 !important; }
+a.phone-link { color: inherit; }
+a.phone-link:hover { color: #35BAF2; text-decoration: none; }
+
+/* --------------------------------------------------------------------------
+   Hero (desktop untouched). Below 960px the photo sits on top and the
+   colored panel with the text sits underneath it, so text never covers faces.
+   -------------------------------------------------------------------------- */
+.lp-hero.lp-hero-left .lp-panel-right > div:not(:last-child) { transform: scaleX(-1); left: auto !important; right: calc(80% - 50px); }
+.lp-hero.lp-hero-left .lp-panel-right > div:nth-child(2) { right: calc(80% - 0px); }
+.lp-hero-copy-right { padding-left: 4%; }
+@media (max-width: 1199px) {
+	.lp-hero { --ph: 58vw; background-size: auto var(--ph) !important; background-color: #2895CC !important; padding-top: calc(var(--ph) + 34px) !important; padding-bottom: 46px !important; }
+	.lp-hero.lp-hero-right { background-position: right top !important; }
+	.lp-hero.lp-hero-left { background-position: left top !important; }
+	.lp-hero.lp-hero-light { background-color: #fff !important; }
+	.lp-hero .lp-hero-panel { width: 100% !important; top: var(--ph) !important; height: calc(100% - var(--ph)) !important; left: 0 !important; right: auto !important; }
+	.lp-hero .lp-hero-panel > div:not(:last-child) { display: none; }
+	.lp-hero .lp-hero-panel > div:last-child { opacity: .25; background-size: cover !important; }
+	.lp-hero .uk-width-1-2\@m, .lp-hero .uk-width-2-5\@m { width: 100%; }
+	.lp-hero-copy-right { padding-left: 40px; }
+	.lp-hero h2 { font-size: 2.1em; }
+	.lp-hero .uk-text-large { font-size: 1.15rem; }
+}
+@media (max-width: 639px) { .lp-hero { --ph: 70vw; } .lp-hero h2 { font-size: 1.7em; } .lp-hero h3 { font-size: 1.3em; } }
+
+/* --------------------------------------------------------------------------
+   Countdown strip (index): box centered, text centered inside it
+   -------------------------------------------------------------------------- */
+.countdown-col { display: flex; justify-content: center; }
+.countdown-box { text-align: center; }
+.countdown-box > .uk-grid { flex-direction: column; margin-left: 0 !important; }
+.countdown-box > .uk-grid > * { padding-left: 0 !important; margin-top: 0 !important; }
+.countdown-box > .uk-grid > * + * { margin-top: 6px !important; }
+@media (max-width: 959px) { .countdown-strip { text-align: center; margin-left: 0 !important; } .countdown-strip > * { padding-left: 0 !important; } }
+
+/* --------------------------------------------------------------------------
+   Benefit figures
+   -------------------------------------------------------------------------- */
+.benefit-grid img { width: auto; max-height: 56px; object-fit: contain; margin-bottom: 6px; }
+.benefit-grid p[style*="65px"] { margin-bottom: 6px; line-height: 1.1; }
+@media (max-width: 639px) {
+	.benefit-grid p[style*="65px"] { font-size: 48px !important; }
+	.benefit-grid.three { margin-left: -10px; }
+	.benefit-grid.three > * { padding-left: 10px; }
+	.benefit-grid.three p:not([style]) { font-size: .85rem; line-height: 1.35; }
+}
+
+/* --------------------------------------------------------------------------
+   Compare plans (index): the white curve covered the text on small screens
+   -------------------------------------------------------------------------- */
+.guide-form .lp-status { margin-top: 16px; }
+@media (max-width: 959px) {
+	.compare .compare-curve { display: none; }
+	.compare h1 { font-size: 2.2em; }
+	.compare .input-line { width: 100% !important; box-sizing: border-box; }
+}
+
+/* --------------------------------------------------------------------------
+   Video
+   -------------------------------------------------------------------------- */
+.video-frame { max-width: 760px; margin: 0 auto 30px; border-radius: 18px; overflow: hidden; box-shadow: 0 18px 40px rgba(40,149,204,.25); background: #000; aspect-ratio: 16 / 9; }
+.video-frame video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
+
+/* --------------------------------------------------------------------------
+   Steps: number and title side by side, in every card
+   -------------------------------------------------------------------------- */
+.intro-text { max-width: 640px; margin-left: auto; margin-right: auto; }
+.step-card { margin: 15px 0 0 15px; }
+.step-head { display: flex; align-items: center; gap: 12px; margin: 0 0 16px !important; }
+.step-num { font-size: 3.5rem; line-height: 1; font-weight: 800; }
+.step-name { font-size: 1.35rem; line-height: 1.15; font-weight: 800; text-transform: uppercase; }
+@media (max-width: 959px) {
+	.steps-grid > * { max-width: 460px; margin-left: auto; margin-right: auto; }
+	.step-card { padding: 40px 34px 70px; }
+	.deco-shape { display: none; }   /* decorative blobs overlapped the stacked cards */
+}
+
+/* --------------------------------------------------------------------------
+   Testimonial (index)
+   -------------------------------------------------------------------------- */
+@media (max-width: 959px) {
+	.quote-section { --qh: 52vw; background-size: auto var(--qh) !important; background-position: right bottom !important; padding-bottom: calc(var(--qh) + 20px) !important; }
+	.quote-section .quote-panel { width: 100% !important; height: calc(100% - var(--qh)) !important; }
+	.quote-section .quote-panel > div:not(:last-child) { display: none; }
+	.quote-section .quote-panel > div:last-child { opacity: .4; }
+	.quote-section .uk-width-2-5\@m { width: 100%; }
+}
+
+/* --------------------------------------------------------------------------
+   Call section + form
+   -------------------------------------------------------------------------- */
+.photo-border2 img, .photo-border img { display: block; }
+@media (max-width: 959px) {
+	.call-section { padding-bottom: 60px !important; background-size: 90% !important; }
+	.call-section .uk-padding { padding: 0; }
+	.photo-border, .photo-border2 { max-width: 360px; display: block; margin: 0 auto; }
+	.photo-border2 { margin-top: 30px; }
+}
+@media (min-width: 960px) and (max-width: 1199px) { .form-block { padding: 50px 8%; } }
+@media (max-width: 639px) { .form-block { padding: 40px 24px 70px; border-radius: 25px 25px 120px 25px; } .form-block h1 { font-size: 2rem; } .form-block h3 { font-size: 1.15rem; } }
+.lp-form .input-line2 { height: 46px; transition: border-color .2s, box-shadow .2s; }
+.lp-form .input-line2:focus { outline: none; box-shadow: 0 2px 0 0 var(--blue); }
+.lp-form .is-invalid { border-bottom-color: #d9534f !important; box-shadow: 0 2px 0 0 #d9534f; }
+.form-req { color: #d9534f; font-size: .9rem; }
+.lp-status { margin: 18px auto 0; max-width: 520px; text-align: center; padding: 12px 16px; border-radius: 12px; font-weight: 600; }
+.lp-status.is-ok { background: #e8f6fd; color: #2272a6; border: 1px solid #35BAF2; }
+.lp-status.is-error { background: #fdf0ef; color: #a5322c; border: 1px solid #e3a19c; }
+.compare .lp-status.is-ok { background: rgba(255,255,255,.2); color: #fff; border-color: #fff; }
+
+/* Thank-you page */
+.thanks-section { padding-bottom: 160px; }
+.back-link { color: #455d90; font-weight: 600; }
+
+/* --------------------------------------------------------------------------
+   Footer (the call box used to be empty on phones)
+   -------------------------------------------------------------------------- */
+.lp-footer { background: rgb(53,186,242); padding: 34px 0; }
+.footer-row { display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+.lp-footer .logo { width: 300px; }
+.footer-call { background: #29c; color: #fff; border-radius: 15px; padding: 16px 36px; }
+.footer-call p { margin: 0; color: #fff; }
+.fc-title { color: #d5b680 !important; font-weight: 800; text-transform: uppercase; font-size: 1.3rem; }
+.fc-name { font-size: 2.4rem; font-weight: 800; text-transform: uppercase; line-height: 1.1; }
+.fc-links { font-size: 1.25rem; font-weight: 800; margin-top: 6px !important; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.fc-links a { color: #fff; }
+.fc-links a:hover { color: #d5b680; text-decoration: none; }
+.fc-links .sep { color: #d5b680; }
+.site-bottom { background: rgb(112,112,112); padding: 18px 0 24px; }
+.site-bottom p { color: var(--light); text-align: center; font-size: .85rem; margin: 6px 0; }
+.site-bottom a.site-credit { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.site-bottom a.site-credit:hover { color: #35BAF2; }
+@media (max-width: 767px) {
+	.footer-row { flex-direction: column; text-align: center; }
+	.lp-footer .logo { width: 220px; }
+	.footer-call { padding: 14px 22px; }
+	.fc-name { font-size: 1.7rem; }
+	.fc-links { flex-direction: column; align-items: center; font-size: 1.05rem; }
+	.fc-links .sep { display: none; }
+}
+
+/* Small screens: big headings and photo frames stay inside the screen */
+@media (max-width: 639px) {
+	h1 { font-size: 2.2em !important; overflow-wrap: break-word; }
+	.why { width: auto !important; padding-left: 0 !important; }
+	.photo-border2 { max-width: calc(100% - 25px) !important; margin-left: 0 !important; }
+	.photo-border { max-width: calc(100% - 25px) !important; margin-left: 25px !important; }
+}
+@media (max-width: 379px) { h1 { font-size: 1.9em !important; } }
+
+/* Special Needs hero on small screens: the photo is the left half of hero-2, so zoom it to fill the width */
+@media (max-width: 1199px) {
+	.lp-hero.lp-hero-left { --ph: min(90vw, 560px); background-size: 200% auto !important; }
+}
+@media (min-width: 960px) and (max-width: 1199px) { .lp-hero .uk-width-1-2\@m, .lp-hero .uk-width-2-5\@m { width: 70%; } .lp-hero-copy-right { margin-left: 0 !important; } }
+/* Bullet lists: wrapped lines line up with the text, not under the dot */
+ul.green-list li { padding-left: 29px; text-indent: -29px; }
+.form-block { box-sizing: border-box; }
+@media (max-width: 959px) { .form-section .form-block { width: auto; margin-left: 16px; margin-right: 16px; } }
+/* Decorative shapes never block clicks; content sits above them */
+.compare-curve, .deco-shape, .lp-hero-panel, .quote-panel { pointer-events: none; }
+.lp-hero-panel a, .quote-panel a { pointer-events: auto; }
+.compare > .uk-container { position: relative; }
+
+/* Index + v3 hero photos have a blank strip on their left: zoom so the photo fills the width */
+@media (max-width: 1199px) { .lp-hero.lp-hero-right { --ph: 50vw; background-size: 145% auto !important; } }
+@media (max-width: 959px) { .lp-hero.lp-hero-right { --ph: 60vw; } }
+@media (max-width: 639px) { .lp-hero.lp-hero-right { --ph: 70vw; background-size: 165% auto !important; } }
+
+/* v2 / v3: pull the form up closer to the call section, and keep it clear of the blue wave below */
+@media (min-width: 960px) {
+	.call-section:has(+ .form-section) { padding-bottom: 60px !important; }
+	.form-section { padding-top: 50px; padding-bottom: 170px; }
+	.form-section .deco-shape { height: 130px !important; }
+}

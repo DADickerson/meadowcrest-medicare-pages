@@ -1,0 +1,775 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "#top",
+            "image": {
+                "$img": "images/Full Logo-Color.png",
+                "alt": "Meadowcrest Family Physicians"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Home",
+                            "url": "#top"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Benefits",
+                            "url": "{{page:index}}#benefits"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "The Process",
+                            "url": "{{page:index}}#process"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact a Rep",
+                            "url": "{{page:index}}#contact"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Make An Appointment",
+                            "url": "{{page:index}}#appointment"
+                        }
+                    }
+                }
+            ],
+            "image_2": {
+                "$img": "images/logo.png",
+                "alt": "Meadowcrest Family Physicians"
+            },
+            "items_2": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Home",
+                            "url": "#top"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Benefits",
+                            "url": "{{page:index}}#benefits"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "The Process",
+                            "url": "{{page:index}}#process"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact a Rep",
+                            "url": "{{page:index}}#contact"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Make An Appointment",
+                            "url": "{{page:index}}#appointment"
+                        }
+                    }
+                }
+            ]
+        },
+        "footer": {
+            "link_url": "#top",
+            "image": {
+                "$img": "images/logo.png",
+                "alt": "Meadowcrest Family Physicians"
+            },
+            "text": "Call Us",
+            "text_2": "Alisha Hughes",
+            "link": {
+                "$link": {
+                    "title": "352-795-0644",
+                    "url": "tel:+13527950644"
+                }
+            },
+            "link_2": {
+                "$link": {
+                    "title": "name@example.com",
+                    "url": "mailto:name@example.com"
+                }
+            },
+            "text_3": "<p>Meadowcrest Family Physicians accepts Medicare Advantage plans from Humana and Ultimate Health Care</p>",
+            "text_4": "© Copyright",
+            "text_5": "2023",
+            "text_6": "|&nbsp; Meadowcrest Family Physicians &nbsp;|&nbsp; All Rights Reserved &nbsp;|&nbsp; Site Design",
+            "link_3": {
+                "$link": {
+                    "title": "D-Zignz",
+                    "url": "https://dzignz.me"
+                }
+            }
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Why switch to Medicare Advantage during Open Enrollment? Lower premiums, keep your Meadowcrest physician. Open Enrollment ends December 7. Call 352-795-0644.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "background_image": {
+                        "$img": "images/web/hero.webp",
+                        "alt": ""
+                    },
+                    "background_image_2": {
+                        "$img": "images/palm-tree.png",
+                        "alt": ""
+                    },
+                    "heading": "Why Switch to <br><strong>Medicare Advantage</strong></br> During Open Enrollment:",
+                    "items": [
+                        {
+                            "item": "Lower Monthly Premiums"
+                        },
+                        {
+                            "item": "Keep Your Primary Care Physician"
+                        },
+                        {
+                            "item": "Receive Outstanding Care"
+                        },
+                        {
+                            "item": "Large Network of Specialists"
+                        },
+                        {
+                            "item": "$0 Copay at Meadowcrest"
+                        },
+                        {
+                            "item": "Get Out of Pocket Maximums"
+                        }
+                    ],
+                    "text": "<i>Our in-office rep will explain your options and make switching pain-free.</i>",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment Today!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "countdown_strip",
+                    "heading": "Don’t wait. Medicare advantage Open Enrollment ends <span style=\"color: #ffd800\">December 7</span>",
+                    "text": "Days",
+                    "text_2": "Left to Enroll"
+                },
+                {
+                    "acf_fc_layout": "body_2",
+                    "image": {
+                        "$img": "images/web/photo.webp",
+                        "alt": "Smiling man hiking through a golden field"
+                    },
+                    "heading": "The benefits",
+                    "heading_2": "of Humana Medicare Advantage",
+                    "items": [
+                        {
+                            "text": "$0",
+                            "text_2": "<p>Copay for Tier 1 and 2 Prescription Drugs</p>"
+                        },
+                        {
+                            "text": "$0",
+                            "text_2": "<p>Copay for Primary Care Physician Visits</p>"
+                        },
+                        {
+                            "text": "$50",
+                            "text_2": "<p>Each Month for Approved Groceries</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "image": {
+                                "$img": "images/teeth.png",
+                                "alt": ""
+                            },
+                            "text": "<p>Dental Benefits Include Dentures and Necessary Extractions</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/eye.png",
+                                "alt": ""
+                            },
+                            "text": "<p>Vision Benefits Include Annual Exam and $400 Credit for Eyewear or Contact Lenses</p>"
+                        }
+                    ],
+                    "image_2": {
+                        "$img": "images/ear.png",
+                        "alt": ""
+                    },
+                    "text": "<p>Hearing Benefits Include [$XXX] for Hearing Aids</p>",
+                    "text_2": "Find out how a Humana Medicare Advantage<br />Plan can save you money.",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "compare_plans",
+                    "background_image": {
+                        "$img": "images/palm-tree.png",
+                        "alt": ""
+                    },
+                    "heading": "Want to compare plans?",
+                    "heading_2": "Download our Medicare Advantage Comparison Guide"
+                },
+                {
+                    "acf_fc_layout": "video_block",
+                    "heading": "A message from Dr. Dickert",
+                    "heading_2": "How Different Plans Can Save You Money",
+                    "video_url": "https://www.meadowcrestfp.com/wp-content/uploads/2022/10/Dr.-Alex.mp4",
+                    "text": "<p><a href=\"#appointment\" class=\"btn uk-button uk-button-primary\">Schedule Your Appointment!</a></p>"
+                },
+                {
+                    "acf_fc_layout": "meadow",
+                    "heading": "Meadowcrest",
+                    "heading_2": "Makes it easy",
+                    "text": "Seeing what plan is right for you shouldn’t take a lot of time. We accept two Medicare Advantage carriers. To help you find which plan makes sense for you, our in-office representative will walk you through your options.",
+                    "heading_3": "<i>Follow These Simple Steps</i>",
+                    "cards": [
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">1</span><span class=\"step-name\" style=\"color: #515b69;\">Schedule</span>",
+                            "text": "<p>Schedule a time to speak with our representative</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">2</span><span class=\"step-name\" style=\"color: #515b69;\">Review</span>",
+                            "text": "<p>Review your options and have your questions answered</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">3</span><span class=\"step-name\" style=\"color: #515b69;\">Enroll</span>",
+                            "text": "<p>Enroll in your Medicare Advantage plan before <strong>December 7</strong></p>"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "carrie",
+                    "background_image": {
+                        "$img": "images/web/carrie-s.webp",
+                        "alt": ""
+                    },
+                    "background_image_2": {
+                        "$img": "images/palm-tree.png",
+                        "alt": ""
+                    },
+                    "text": "<i>What our patients who switched are saying:</i>",
+                    "heading": "“Switching my plan has helped give me a greater peace of mind when I need to visit the doctor”",
+                    "image": {
+                        "$img": "images/Star rating.png",
+                        "alt": "5 out of 5 stars"
+                    },
+                    "heading_2": "- Carrie S.",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment Today!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "call",
+                    "background_image": {
+                        "$img": "images/palm-tree2.png",
+                        "alt": ""
+                    },
+                    "heading": "Call Alisha Hughes",
+                    "link": {
+                        "$link": {
+                            "title": "352-795-0644",
+                            "url": "tel:+13527950644"
+                        }
+                    },
+                    "text": "<p>We are available Monday through Friday 8 a.m. to 5 p.m. via phone or in person, to walk you through your options and answer any questions. Call Alisha today.</p> <p><a href=\"#appointment\" class=\"btn uk-button uk-button-primary\">Schedule Your Appointment!</a></p>",
+                    "image": {
+                        "$img": "images/web/photo2.webp",
+                        "alt": "Alisha Hughes"
+                    },
+                    "heading_2": "Talk With Us",
+                    "heading_3": "About Making the Switch Today",
+                    "text_2": "*Required for submission"
+                }
+            ]
+        },
+        "landing v2": {
+            "title": "Special Needs Plan",
+            "slug": "landing-v2",
+            "type": "page",
+            "excerpt": "Avoid expensive prescription costs with a Humana Special Needs Plan. Open to patients with diabetes, heart, lung and cardiovascular disease - no need to wait for open enrollment. Call 352-795-0644.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "background_image": {
+                        "$img": "images/web/hero-2.webp",
+                        "alt": ""
+                    },
+                    "background_image_2": {
+                        "$img": "images/palm-tree.png",
+                        "alt": ""
+                    },
+                    "heading": "Avoid Expensive <br><strong>Prescription Costs</strong></br> With A Special Needs Plan",
+                    "items": [
+                        {
+                            "item": "Stay out of the Donut Hole"
+                        },
+                        {
+                            "item": "Lower your overall costs"
+                        },
+                        {
+                            "item": "Don’t have to wait for open enrollment"
+                        },
+                        {
+                            "item": "Patients with qualifying conditions are eligible"
+                        },
+                        {
+                            "item": "Keep your Primary Care Physician"
+                        },
+                        {
+                            "item": "Receive the outstanding care you deserve"
+                        }
+                    ],
+                    "text": "<i>Our in-office rep will explain your options and make switching pain-free.</i>",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment Today!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "section_dark",
+                    "style": "background-color:#515B69",
+                    "heading": "Open To Patients With Diabetes, Heart, Lung and Cardiovascular Disease No Need To Wait For Open Enrollment, <span style=\"color: #dbb578\">Switch Now</span>"
+                },
+                {
+                    "acf_fc_layout": "body_2_2",
+                    "image": {
+                        "$img": "images/web/benefits-2.webp",
+                        "alt": "Older couple jogging together outdoors"
+                    },
+                    "heading": "The benefits",
+                    "heading_2": "of the Special Needs Plan",
+                    "items": [
+                        {
+                            "text": "$0",
+                            "text_2": "<p>Copay for Tier 1 and 2 Prescription Drugs</p>"
+                        },
+                        {
+                            "text": "$35",
+                            "text_2": "<p>Pay no more than $35 a month on insulin</p>"
+                        },
+                        {
+                            "text": "$0",
+                            "text_2": "<p>Copay for Primary Care Physician Visits </p>"
+                        }
+                    ],
+                    "text": "Find out how a Humana Special Needs<br />Plan can save you money.",
+                    "link": {
+                        "$link": {
+                            "title": "Find out more",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "meadow_2",
+                    "heading": "Meadowcrest",
+                    "heading_2": "Makes it easy",
+                    "text": "We have your best interest in mind. Always. Let us show you how you can avoid the donut hole and save some money. We’ll walk you through it every step of the way.",
+                    "heading_3": "<i>Follow These Simple Steps</i>",
+                    "cards": [
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">1</span><span class=\"step-name\" style=\"color: #515b69;\">Schedule</span>",
+                            "text": "<p>Schedule a time to speak with our representative</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">2</span><span class=\"step-name\" style=\"color: #515b69;\">Review</span>",
+                            "text": "<p>Review your options and have your questions answered</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">3</span><span class=\"step-name\" style=\"color: #515b69;\">Enroll</span>",
+                            "text": "<p>No waiting until the end of the year. Start saving now.</p>"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Get Started Today!",
+                            "url": "#appointment"
+                        }
+                    },
+                    "css_class": "btn uk-button uk-button-primary"
+                },
+                {
+                    "acf_fc_layout": "call_2",
+                    "background_image": {
+                        "$img": "images/palm-tree2.png",
+                        "alt": ""
+                    },
+                    "heading": "Give Our Office a Call",
+                    "link": {
+                        "$link": {
+                            "title": "352-795-0644",
+                            "url": "tel:+13527950644"
+                        }
+                    },
+                    "text": "<p>We’re available Monday through Friday 8 a.m. to 5 p.m. via phone or in person to walk you through your options and answer any questions. Call our office today and ask for Alisha Hughes.</p> <p><a href=\"#appointment\" class=\"btn uk-button uk-button-primary\">Schedule Your Appointment!</a></p>",
+                    "image": {
+                        "$img": "images/web/call.webp",
+                        "alt": "Smiling woman talking on the phone"
+                    }
+                },
+                {
+                    "acf_fc_layout": "form_section",
+                    "heading": "Talk With Us",
+                    "heading_2": "About Making the Switch Today",
+                    "text": "*Required for submission"
+                }
+            ]
+        },
+        "landing v3": {
+            "title": "Switch to Meadowcrest",
+            "slug": "landing-v3",
+            "type": "page",
+            "excerpt": "Switch to Meadowcrest and receive the care you deserve: better appointment times, a responsive staff and an experienced team. Fill out our New Patient form or call 352-677-2570.",
+            "hide_header": false,
+            "hide_footer": true,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_3",
+                    "background_image": {
+                        "$img": "images/web/hero-v3.webp",
+                        "alt": ""
+                    },
+                    "background_image_2": {
+                        "$img": "images/palm-tree.png",
+                        "alt": ""
+                    },
+                    "heading": "Switch to <br />Meadowcrest and <br><strong>Receive the Care You Deserve</strong>",
+                    "items": [
+                        {
+                            "item": "Receive better appointment times, faster."
+                        },
+                        {
+                            "item": "Our attentive staff is highly responsive."
+                        },
+                        {
+                            "item": "Enjoy outstanding care from an experienced <span class=\"list-line\">team.</span>"
+                        }
+                    ],
+                    "text": "<i>Just fill out our New Patient form and we’ll<br /> show you what excellent care looks like.</i>",
+                    "link": {
+                        "$link": {
+                            "title": "Patient Enrollment Form",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "section_dark",
+                    "style": "background-color:#455d90",
+                    "heading": "You Don’t Have to Suffer from Substandard Primary Care Treatment"
+                },
+                {
+                    "acf_fc_layout": "body_2_3",
+                    "image": {
+                        "$img": "images/web/why.webp",
+                        "alt": "Smiling patient with her doctor"
+                    },
+                    "heading": "Why Meadowcrest?",
+                    "heading_2": "Just a few reasons to choose us as your Primary Care Physician",
+                    "items": [
+                        {
+                            "text": "5",
+                            "text_2": "<p>Primary Care Doctors on Staff</p>"
+                        },
+                        {
+                            "text": "25",
+                            "text_2": "<p>Years of Serving Citrus County</p>"
+                        },
+                        {
+                            "text": "11",
+                            "text_2": "<p>Services like Onsite X-Rays, Diagnostic Labs and More</p>"
+                        }
+                    ],
+                    "text": "<i>To see the Meadowcrest difference,<br /> start by filling out our New Patient form.</i>",
+                    "link": {
+                        "$link": {
+                            "title": "Patient Enrollment Form",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "meadow_2",
+                    "heading": "Meadowcrest",
+                    "heading_2": "Focuses on You",
+                    "text": "We have your best interests in mind. Always. If you’re in need of a Primary Care Physician who offers complete care, we’re ready to serve you.",
+                    "heading_3": "<i>Follow These Simple Steps</i>",
+                    "cards": [
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">1</span><span class=\"step-name\" style=\"color: #515b69;\">Submit Form</span>",
+                            "text": "<p>Fill out our form to get the ball rolling</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">2</span><span class=\"step-name\" style=\"color: #515b69;\">Schedule Appointment</span>",
+                            "text": "<p>We’ll review your submission and reach out for an appointment</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\" style=\"color: #d5b680;\">3</span><span class=\"step-name\" style=\"color: #515b69;\">Be Seen</span>",
+                            "text": "<p>Meet with your new physician. Yes, an actual physician</p>"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Patient Enrollment Form",
+                            "url": "#appointment"
+                        }
+                    },
+                    "css_class": "btn-v3 uk-button uk-button-primary"
+                },
+                {
+                    "acf_fc_layout": "call_3",
+                    "background_image": {
+                        "$img": "images/palm-tree2.png",
+                        "alt": ""
+                    },
+                    "heading": "GIVE US A CALL",
+                    "link": {
+                        "$link": {
+                            "title": "352-677-2570",
+                            "url": "tel:+13526772570"
+                        }
+                    },
+                    "text": "<p>We’re available Monday through Friday 8 a.m. to 5 p.m. via phone or in person to walk you through your options and answer any questions. Call our office today and ask for Alisha Hughes.</p>",
+                    "link_2": {
+                        "$link": {
+                            "title": "Patient Enrollment Form",
+                            "url": "#appointment"
+                        }
+                    },
+                    "image": {
+                        "$img": "images/web/call-us.webp",
+                        "alt": "Smiling woman talking on the phone"
+                    }
+                },
+                {
+                    "acf_fc_layout": "form_section_2",
+                    "heading": "Get Started on Making the Switch Today",
+                    "heading_2": "Please fill out the form below",
+                    "text": "*Required for submission"
+                },
+                {
+                    "acf_fc_layout": "footer",
+                    "link_url": "#top",
+                    "image": {
+                        "$img": "images/logo.png",
+                        "alt": "Meadowcrest Family Physicians"
+                    },
+                    "text": "Give Us a Call",
+                    "link": {
+                        "$link": {
+                            "title": "352-677-2570",
+                            "url": "tel:+13526772570"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "site_bottom",
+                    "text": "<p>Meadowcrest Family Physicians accepts Medicare Advantage plans from Humana and Ultimate Health Care</p>",
+                    "text_2": "© Copyright",
+                    "text_3": "2023",
+                    "text_4": "|&nbsp; Meadowcrest Family Physicians &nbsp;|&nbsp; All Rights Reserved &nbsp;|&nbsp; Site Design",
+                    "link": {
+                        "$link": {
+                            "title": "D-Zignz",
+                            "url": "https://dzignz.me"
+                        }
+                    }
+                }
+            ]
+        },
+        "thank-you-v3": {
+            "title": "Thank You",
+            "slug": "thank-you-v3",
+            "type": "page",
+            "excerpt": "Thank you for your submission. We will contact you soon to schedule an appointment.",
+            "hide_header": true,
+            "hide_footer": true,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "header",
+                    "link_url": "{{page:landing v3}}",
+                    "image": {
+                        "$img": "images/Full Logo-Color.png",
+                        "alt": "Meadowcrest Family Physicians"
+                    },
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Home",
+                                    "url": "{{page:landing v3}}#top"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Benefits",
+                                    "url": "{{page:landing v3}}#benefits"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "The Process",
+                                    "url": "{{page:landing v3}}#process"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Contact a Rep",
+                                    "url": "{{page:landing v3}}#contact"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Make An Appointment",
+                                    "url": "{{page:landing v3}}#appointment"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "mobile_menu",
+                    "image": {
+                        "$img": "images/logo.png",
+                        "alt": "Meadowcrest Family Physicians"
+                    },
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Home",
+                                    "url": "{{page:landing v3}}#top"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Benefits",
+                                    "url": "{{page:landing v3}}#benefits"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "The Process",
+                                    "url": "{{page:landing v3}}#process"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Contact a Rep",
+                                    "url": "{{page:landing v3}}#contact"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Make An Appointment",
+                                    "url": "{{page:landing v3}}#appointment"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "thank_you",
+                    "heading": "Thank you",
+                    "heading_2": "For your submission",
+                    "text": "We will contact you soon to schedule an appointment.",
+                    "text_2": "<p><a href=\"{{page:landing v3}}\" class=\"btn-v3 uk-button uk-button-primary\">&larr; Back to the page</a></p>"
+                },
+                {
+                    "acf_fc_layout": "footer",
+                    "link_url": "#top",
+                    "image": {
+                        "$img": "images/logo.png",
+                        "alt": "Meadowcrest Family Physicians"
+                    },
+                    "text": "Give Us a Call",
+                    "link": {
+                        "$link": {
+                            "title": "352-677-2570",
+                            "url": "tel:+13526772570"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "site_bottom",
+                    "text": "<p>Meadowcrest Family Physicians accepts Medicare Advantage plans from Humana and Ultimate Health Care</p>",
+                    "text_2": "© Copyright",
+                    "text_3": "2023",
+                    "text_4": "|&nbsp; Meadowcrest Family Physicians &nbsp;|&nbsp; All Rights Reserved &nbsp;|&nbsp; Site Design",
+                    "link": {
+                        "$link": {
+                            "title": "D-Zignz",
+                            "url": "https://dzignz.me"
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}
